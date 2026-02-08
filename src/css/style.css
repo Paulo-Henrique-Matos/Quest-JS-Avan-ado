@@ -1,0 +1,127 @@
+body {
+  min-height: 100vh;
+  font-family: "Roboto", sans-serif;
+  background-image: url("../images/background-image.jpg");
+  background-repeat: repeat-x;
+  background-size: auto 100vh;
+  background-position: center top;
+}
+
+
+.page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  gap: 60px;
+  margin: 0 50px;
+}
+
+.hero {
+  width: 300px;
+  height: 111px;
+}
+
+.hero__title {
+  font-weight: 900;
+  font-size: 20px;
+  color: var(--cor-branca);
+  padding-bottom: 11px;
+}
+
+.hero__subtitle {
+  font-weight: 400;
+  font-size: 15px;
+  color: var(--cor-branca);
+}
+
+.form-section {
+  background-color: var(--cor-branca);
+  width: 340px;
+  height: 388px;
+  padding: 20px;
+}
+
+/* campos */
+.field--name,
+.field--email,
+.field--phone,
+.field--message {
+  font-weight: 400;
+  font-size: 15px;
+  color: #000000;
+  padding: 8px 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  width: 298px;
+  border: 1px solid #000000;
+  font-family: "Roboto", sans-serif;
+}
+
+.field--name::placeholder,
+.field--email::placeholder,
+.field--phone::placeholder,
+.field--message::placeholder {
+  font-weight: 700;
+  font-size: 15px;
+  color: #a8a8a8;
+  color: rgba(0, 0, 0, 0.3);
+}
+
+/* botão */
+.btn-submit {
+  background-color: var(--cor-primaria);
+  color: var(--cor-branca);
+  font-weight: 700;
+  font-size: 15px;
+  height: 41px;
+  width: 298px;
+  margin: 26px 0;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background-color: rgba(60, 204, 135, 0.8);
+}
+
+.required-hint {
+  font-weight: 400;
+  font-size: 15px;
+  margin: -12px -7px;
+}
+
+input,
+textarea {
+  border: 1px solid black;
+  outline: none;
+}
+
+/* validação */
+.field--empty {
+  border-color: var(--cor-erro);
+}
+
+.field--filled {
+  border-color: #00c22b;
+}
+
+/* mensagem de erro */
+.field__error {
+  color: #f52e2e;
+  font-weight: 400;
+  font-size: 8px;
+  display: none;
+  margin-top: -16px;
+  margin-bottom: 7px;
+}
+
+.field--message + .field__error {
+  margin-top: -20px;
+  margin-bottom: 17px;
+}
+
+.field__error--active {
+  display: block;
+}

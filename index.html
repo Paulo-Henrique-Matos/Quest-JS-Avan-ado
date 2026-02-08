@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"/>
+
+    <link rel="stylesheet" href="./src/css/reset.css" />
+    <link rel="stylesheet" href="./src/css/variables.css" />
+    <link rel="stylesheet" href="./src/css/style.css" />
+
+    <title>Formulário de Cadastro</title>
+  </head>
+  <body>
+    <main class="page">
+      <div class="hero">
+        <h1 class="hero__title">
+          FICOU COM DÚVIDA? <br />
+          NOS MANDE UMA MENSAGEM!
+        </h1>
+
+        <p class="hero__subtitle">
+          caso tenha ficado com qualquer dúvida basta nos mandar uma mensagem e
+          entraremos em contato em menos de 24h.
+        </p>
+      </div>
+
+      <div class="content">
+        <section class="form-section">
+          <form class="contact-form" action="/enviar" method="post" novalidate>
+            
+            <label for="fullName"></label>
+            <input type="text" id="fullName" name="nome" class="field field--name" placeholder="Nome completo *" required/>
+            <span class="field__error">campo obrigatório</span>
+
+            <label for="userEmail"></label>
+            <input type="email" id="userEmail" name="email" class="field field--email" placeholder="Email *" required/>
+            <span class="field__error">campo obrigatório</span>
+
+            <label for="userPhone"></label>
+            <input type="tel" id="userPhone" name="telefone" class="field field--phone" placeholder="Telefone *" required/>
+            <span class="field__error">campo obrigatório</span>
+
+            <label for="userMessage"></label>
+            <textarea name="mensagem" id="userMessage" cols="30" rows="5" class="field field--message" placeholder="Mensagem *" required></textarea>
+            <span class="field__error">campo obrigatório</span>
+
+            <p id="requiredHint" class="required-hint">*campos obrigatórios</p>
+
+            <input type="submit" name="submit" id="btnSubmit" class="btn-submit"/>
+          </form>
+        </section>
+      </div>
+    </main>
+    <script src="./src/js/index.js"></script>
+  </body>
+</html>
